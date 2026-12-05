@@ -1,0 +1,9 @@
+MED360 · ATLAS INTERACTIVO · BLOQUE 03
+Actualización acumulativa: 9 de 15 infografías (bloques 01–03).
+Nuevos recursos: 07 Circulación sanguínea, 08 Ciclo cardíaco, 09 Mecánica respiratoria.
+24 puntos, 12 capas, 12 etapas y 3 simuladores educativos adicionales.
+Láminas 1800 × 3300 px, PDF vectorial y SVG interactivo.
+Sube los archivos del parche a la raíz del repositorio, respetando infografias/. No borres otros archivos. Commit changes; luego Ctrl+F5 y Multimedia → Infografías.
+Pruebas locales: sintaxis JS; Chromium con recursos de código integrados, red bloqueada; filtros, navegación, capas, puntos, etapas, comparaciones, zoom, cálculos, restablecimiento, anchura móvil y presencia de archivos PDF/PNG. No equivale a una prueba en GitHub Pages.
+Diagramas originales esquemáticos; no son modelos 3D ni herramientas clínicas.
+No se modifica config.js, Supabase, biblioteca, guías, multimedia, preguntas ni portada en el parche.
