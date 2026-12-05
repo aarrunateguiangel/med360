@@ -1,0 +1,8 @@
+MED360 · ATLAS INTERACTIVO · BLOQUE 04
+Actualización acumulativa: 12 de 15 infografías (bloques 01–04).
+10 Intercambio gaseoso, 11 Anatomía de la nefrona, 12 Formación de la orina.
+24 puntos, 14 capas, 12 etapas y 3 laboratorios adicionales.
+Láminas de 1800 × 3300 px, PDF vectoriales y SVG.
+Sube todos los archivos del parche a la raíz del repositorio, respetando infografias/. No borres los archivos anteriores. Commit changes, Ctrl+F5, Multimedia → Infografías.
+Pruebas locales: sintaxis JS; Chromium con código local integrado y red bloqueada; filtros, puntos, capas, etapas, comparación, zoom, simuladores y restablecimiento, anchura móvil, conservación de la portada y presencia de PDF/PNG. No equivale a una prueba en GitHub Pages ni a una descarga real por navegador.
+Modelos educativos simplificados, no herramientas clínicas ni imágenes 3D. No se modifica config.js, Supabase ni los demás recursos existentes.
