@@ -8,3 +8,8 @@ body{background:var(--bg);color:var(--text);font-family:var(--font);font-size:15
 @media(prefers-reduced-motion:reduce){*,*::before,*::after{scroll-behavior:auto!important;transition:none!important;animation:none!important}}
 
 .yt-frame{width:100%;aspect-ratio:16/9;background:#102b40;border-radius:12px;overflow:hidden}.yt-frame iframe{display:block;width:100%;height:100%;border:0;border-radius:0}.youtube-grid{margin-bottom:28px}.youtube-grid .card h3{margin-top:14px}
+
+/* Portada MED360: imagen integral, sin etiquetas inferiores. */
+.welcome .heart-art{padding:56px 7% 30px;box-sizing:border-box;min-height:0}
+.welcome .heart-art>img{display:block;width:100%;height:auto;max-height:none;object-fit:contain;border-radius:18px;filter:drop-shadow(0 12px 22px #060e2440)}
+@media(max-width:680px){.welcome .heart-art{padding:42px 23px 24px;min-height:0}.welcome .heart-art>img{height:auto;border-radius:14px}}

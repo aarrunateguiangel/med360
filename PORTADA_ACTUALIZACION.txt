@@ -1,0 +1,8 @@
+MED360 — Actualización de portada
+
+Base: MED360_atlas_bloque03.zip (9 infografías interactivas).
+Archivos modificados: app.js, v3.css. Archivo nuevo: hero-med360.webp.
+Se retiraron las tres etiquetas solicitadas y sus elementos exclusivos. Se conserva MEDICINA HUMANA y los rótulos superiores. Se integra la imagen aprobada.
+
+Para actualizar GitHub Pages: extrae el ZIP de parche, sube solo app.js, v3.css y hero-med360.webp a la raíz del repositorio (reemplaza los dos archivos existentes). No borres otros archivos ni reemplaces config.js. Haz Commit changes y recarga con Ctrl+F5 cuando se publique.
+El ZIP completo es una copia de la versión de base recuperada, no una copia verificada del repositorio en vivo. Usa el parche para conservar configuraciones y cambios posteriores.
