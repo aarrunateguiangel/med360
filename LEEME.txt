@@ -1,0 +1,33 @@
+MED360 3.0 — Biblioteca ampliada a 19 títulos
+================================================
+Proyecto Unidad II · UPAO · Medicina Humana · Recursos Digitales
+
+ABRIR Y PROBAR
+1. Extrae todo el ZIP en Windows. Abre index.html con Chrome o Edge.
+2. La navegación y el banco de 790 preguntas se cargan desde data.js, sin servidor local.
+3. En Biblioteca, abre una ficha y pulsa Abrir PDF local para seleccionar el libro que ya tienes. El archivo se mantiene en tu dispositivo; no se transmite.
+4. En Guías, abre o descarga Fundamentos de anatomía humana (21 páginas, sin preguntas ni claves).
+
+ESTADO REAL
+- Diseño web renovado, logo original SVG, modo claro/oscuro, biblioteca de 19 fichas con portadas, favoritos y visor local, 790 preguntas integradas y recursos multimedia heredados.
+- Primera guía original: 21 páginas. También está incluida la segunda guía (sistema musculoesquelético, 23 páginas). Otras 13 guías previstas todavía no están creadas. Los PDF breves antiguos se han retirado del catálogo.
+- Los 19 libros completos no están dentro del ZIP: sus enlaces de Google Drive ya están configurados. Falta verificar acceso sin iniciar sesión.
+- Chat, foro y registro: URL y clave pública Supabase configuradas; el equipo ejecutó el SQL y configuró autenticación. Falta probar la comunicación real.
+- Los videos, audios, fotos e infografías provienen de la versión anterior. No se presentan como nuevas producciones.
+- El equipo proporcionó el enlace del canal y tres videos de YouTube. Los tres reproductores están integrados en Multimedia; se conservan las versiones MP4 descargables. Falta verificar la reproducción pública y los títulos de los videos.
+- No se ha publicado esta versión; no borrar la web anterior. La revisión académica individual del banco sigue pendiente. Esta entrega permite pruebas públicas antes de completar las 13 guías restantes.
+
+LIBROS COMPLETOS EN DRIVE
+Sube los 19 archivos originales a una carpeta propia de Google Drive con la autorización de distribución indicada por el equipo. Para lectura pública, configura el acceso de lector por enlace a cada archivo (si está permitido), copia el enlace de compartir de cada uno y pégalo en el campo que corresponda en config.js (los 19 identificadores ya figuran en config.js). La aplicación reconoce los enlaces habituales /file/d/.../view y crea un visor. La descarga de archivos grandes puede exigir confirmación de Drive. Comprueba todos los enlaces desde una ventana privada. No se han verificado los permisos independientemente ni se han cargado los libros a una cuenta externa.
+
+SUPABASE
+Crear un proyecto sin servicios de pago. Ejecutar supabase.sql en SQL Editor. Configurar Authentication, correo y URL de redirección del sitio. Pegar la Project URL y la clave pública publishable o anon en config.js. Nunca usar service_role, claves secretas ni contraseñas. Hacer pruebas desde dos dispositivos y revisar las políticas de seguridad y moderación. El esquema no está probado en Supabase real.
+
+PUBLICACIÓN DE PRUEBA (antes de completar la colección)
+Mantener el repositorio med360 y su URL. Cargar los archivos y carpetas contenidos en este ZIP (no el ZIP mismo); conservar index.html en la raíz, rama main. Para retirar archivos breves anteriores, eliminar la carpeta pdf del repositorio una vez confirmada la nueva versión. Configurar GitHub Pages desde main / (root). Comprobar carga, enlaces, visualización móvil, reproducción, PDFs, chat y foro. No entregar hasta que los elementos requeridos funcionen.
+
+YOUTUBE
+Canal configurado: https://www.youtube.com/@MED360Medicina. El equipo indica que las tres microclases ya están publicadas. Comprobar que los videos se reproduzcan desde la web publicada, y en una ventana privada. Si la inserción está bloqueada, usar el enlace Ver en YouTube o los MP4 locales.
+
+EQUIPO
+Arrunategui Sandoval, Angel; Frias Ortiz, Tracy; Panta Saavedra, Danna; Sanchez Arevalo, Dariana; Vargas Macalupu, Stefany; Vilchez Benites, Maria.

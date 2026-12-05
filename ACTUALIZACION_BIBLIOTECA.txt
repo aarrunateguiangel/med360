@@ -1,0 +1,1 @@
+Los 19 enlaces de lectura de Google Drive han sido incorporados a config.js. No se han modificado los permisos de Drive. Verificar el acceso sin sesión de Google en una ventana de incógnito. Netter Atlas de Anatomía Humana 8a edición es un archivo adicional de la carpeta y no forma parte de este catálogo de 19. Falta vincular YouTube y completar las guías.
