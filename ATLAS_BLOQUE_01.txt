@@ -1,0 +1,9 @@
+MED360 — ATLAS INTERACTIVO / BLOQUE 01 (3 de 15)
+
+Temas: 01 Planos y ejes anatómicos; 02 Organización del sistema nervioso; 03 Estructura de la neurona.
+Cada recurso: SVG original, explorador de puntos, capas, secuencia reproducible (reproduce/pausa/avanza/reinicia), comparaciones, zoom, referencias, PNG 1800×3300 y PDF vectorial. Los esquemas no son modelos 3D ni imágenes clínicas, y las secuencias no son simuladores cuantitativos.
+Galería renovada con buscador y filtros. Los 12 recursos originales restantes siguen disponibles como láminas estáticas.
+
+ACTUALIZACIÓN: descomprime el parche y sube el contenido de su raíz al repositorio med360, rama main, respetando la carpeta infografias. No elimines ningún archivo existente. Incluye hero-heart.png por compatibilidad con la actualización anterior. No subas el ZIP directamente. Guarda el commit y, una vez publicado, recarga con Ctrl+F5. Abre Multimedia > Infografías.
+
+CONTROL DE CALIDAD: sintaxis JS comprobada con Node. Prueba en Chromium usando HTML y scripts locales insertados en la página: 15 fichas, búsqueda y filtros, puntos, capas, reproducción de etapas, pausa, comparación, zoom y navegación, tamaño móvil 390 px sin desbordamiento de página, ruta de imagen hero-heart.png, ausencia de excepciones JS durante esa prueba. PNG y PDF: existencia y dimensiones, renderizado de cada PDF e inspección visual. Las descargas HTTP reales, pantalla completa, enlaces externos, medios y Supabase no fueron comprobados en producción. No se cambian data.js, data.json, config.js, community.js, supabase.sql ni los recursos anteriores. Las referencias a páginas corresponden al archivo PDF consultado, no necesariamente a paginación impresa. Falta revisión por docente, publicación y 12 infografías adicionales.
