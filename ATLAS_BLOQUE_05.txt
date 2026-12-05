@@ -1,0 +1,10 @@
+MED360 — ATLAS INTERACTIVO COMPLETO / BLOQUE 05
+
+15 de 15 infografías renovadas. Nuevas: 13 Eje hipotálamo-hipófisis, 14 Ciclo menstrual, 15 Espermatogénesis y ovogénesis.
+Cada una dispone de explorador de estructuras, capas, recorrido por etapas, comparación, zoom y descargas PNG (1800 × 3300) y PDF vectorial. Se agregan tres laboratorios: retrocontrol tiroideo relativo, perfiles hormonales ilustrativos y ploidía/cromátidas. Son esquemas didácticos, no modelos 3D ni instrumentos diagnósticos.
+
+INSTALACIÓN: extraer el parche y subir los archivos a la raíz del repositorio med360, conservando la carpeta infografias. Confirmar cambios en main. Tras desplegar GitHub Pages, recargar con Ctrl+F5 y abrir Multimedia > Infografías. El parche incluye los 15 recursos y la ilustración realista de portada; no contiene ni sobrescribe config.js, community.js, datos de libros, evaluaciones, audios o guías.
+
+CONTROL LOCAL: Chromium, sin acceso externo, 15 tarjetas, filtro y búsqueda, tres exploradores nuevos, capas, etapas, comparaciones, zoom, cálculo, restablecimiento, vista móvil de 390 px y comprobación de archivos. Sintaxis JS verificada. PNG y PDF comprobados; versiones anteriores preservadas byte a byte. No se comprobó la publicación en GitHub, ni acceso a Supabase, YouTube o Drive.
+
+FUENTES: Costanzo Fisiología 7.ª ed., cap. 7 (PDF pp. 343, 353–358, 385–392); Langman Embriología médica como referencia complementaria para gametogénesis (edición no verificada).
