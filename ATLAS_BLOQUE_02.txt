@@ -1,0 +1,7 @@
+MED360 — ATLAS INTERACTIVO / BLOQUE 02 (acumulativo)
+
+Incluye 6 de 15 temas renovados. Nuevos: 04 potencial de acción; 05 sinapsis neuronal; 06 anatomía del corazón. Cada uno: SVG interactivo, PNG de 1800 x 3300 px y PDF vectorial.
+
+Instalación: descomprime el parche acumulativo y sube su contenido a la raíz del repositorio main de MED360, respetando la carpeta infografias. Sustituye atlas.js, atlas-data.js, atlas.css, app.js e index.html. No borres archivos ni cambies config.js. Si ya instalaste el bloque 01, los archivos 01–03 se conservan sin cambios. Commit changes, confirma publicación en Actions y actualiza el navegador (Ctrl+F5).
+
+Pruebas realizadas: sintaxis JavaScript con Node; Chromium local con código y CSS incrustados y solicitudes externas bloqueadas: galería de 15 recursos y filtro de 6 interactivos; selección, capas, controles de etapas, reproducción y zoom; simulador de potencial de acción subumbral, supraumbral y refractario absoluto; sumación excitadora/inhibidora; gasto cardíaco 75×70/1000=5.25 y 100×80/1000=8.00 L/min, reinicio; ancho móvil 390 px, portada y recursos anteriores. Revisión visual de PDFs renderizados y PNG de dimensiones correctas. El proyecto completo conserva la configuración Supabase, Drive y YouTube exactamente igual al bloque 01. No se probó contra los servicios externos ni en GitHub Pages en vivo. Los esquemas son vectoriales didácticos, no modelos 3D ni imágenes de disección. Los simuladores son aproximaciones explícitamente simplificadas. Nueve temas siguen como láminas originales.
