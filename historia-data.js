@@ -66,13 +66,13 @@ window.MED360_HISTORY = [
     "year": 1543,
     "place": "Basilea, Suiza",
     "category": "Orígenes y anatomía",
-    "objectDate": "Edición impresa de 1543; lámina de esqueleto",
-    "license": "CC BY 4.0 (reportada para la ficha)",
-    "credit": "Wellcome Collection, De humani corporis fabrica",
+    "objectDate": "Lámina VIII de músculos, página 192 de la edición de 1543",
+    "license": "CC BY 4.0 (según ficha consultada anteriormente)",
+    "credit": "Wellcome Collection, De humani corporis fabrica, p. 192",
     "source": "https://wellcomecollection.org/works/pahtkhab",
     "commonsTitle": "",
-    "status": "manual",
-    "preview": "",
+    "status": "open",
+    "preview": "historia-img/pieza04_vesalio.png",
     "legend": [
       "La obra De humani corporis fabrica libri septem, publicada en 1543, constituye una referencia decisiva para comprender la renovación de la anatomía europea. La lámina seleccionada pertenece a la tradición ilustrativa del tratado y representa el esqueleto humano con un elevado grado de detalle para los medios de impresión de su época.",
       "Andrés Vesalio defendió el estudio directo de los cadáveres humanos y contrastó descripciones aceptadas durante siglos con sus propias observaciones. Al hacerlo, identificó discrepancias entre la anatomía humana y algunas afirmaciones procedentes de la tradición galénica, que había incorporado resultados de disecciones animales. La obra no surgió de forma aislada: se inscribió en un contexto de renovación universitaria, difusión impresa y colaboración entre anatomistas, dibujantes y grabadores.",
@@ -106,17 +106,20 @@ window.MED360_HISTORY = [
     "year": 1628,
     "place": "Fráncfort, publicación",
     "category": "Orígenes y anatomía",
-    "objectDate": "Portada o edición impresa de 1628",
-    "license": "CC0 / dominio público según reproducción",
-    "credit": "Smithsonian Libraries; Wellcome Collection",
-    "source": "https://library.si.edu/digital-library/book/exercitatioanat00harv",
-    "commonsTitle": "",
-    "status": "manual",
-    "preview": "",
+    "objectDate": "Retrato histórico de William Harvey; tratado publicado en 1628",
+    "license": "CC BY 4.0",
+    "credit": "Wellcome Collection, M0006602",
+    "source": "https://commons.wikimedia.org/wiki/File:Portrait_of_William_Harvey_%281578_-_1657%29%2C_surgeon_Wellcome_M0006602.jpg",
+    "commonsTitle": "Portrait of William Harvey (1578 - 1657), surgeon Wellcome M0006602.jpg",
+    "status": "open",
+    "preview": "https://upload.wikimedia.org/wikipedia/commons/9/98/Portrait_of_William_Harvey_%281578_-_1657%29%2C_surgeon_Wellcome_M0006602.jpg",
     "legend": [
-      "La edición de De motu cordis et sanguinis in animalibus representa un momento fundamental de la fisiología experimental. William Harvey publicó en 1628 sus argumentos sobre la circulación de la sangre y el papel del corazón como órgano impulsor. El documento permite estudiar una transformación conceptual, no solamente la descripción de una estructura anatómica.",
+      "El retrato histórico de William Harvey acompaña la historia de su tratado sobre el movimiento del corazón y la sangre, publicado en 1628. El médico inglés transformó la comprensión del sistema cardiovascular mediante observaciones anatómicas, experimentación y razonamientos cuantitativos.",
       "Harvey combinó observaciones, experimentos y estimaciones de la cantidad de sangre movilizada por el corazón. Con ello cuestionó la idea de una producción continua de sangre destinada a ser consumida por los tejidos. Aunque no podía visualizar directamente los capilares con los medios disponibles, dedujo que debía existir comunicación entre el territorio arterial y el venoso. Las observaciones microscópicas de Marcello Malpighi contribuirían posteriormente a explicar esa conexión.",
       "La medicina actual estudia el sistema cardiovascular como un circuito dinámico en el que se relacionan presión, resistencia, flujo y retorno venoso. La obra constituye un antecedente importante del razonamiento cuantitativo que permite interpretar el gasto cardíaco, la perfusión tisular y las consecuencias fisiológicas de la insuficiencia cardíaca."
+    ],
+    "fallbacks": [
+      "https://commons.wikimedia.org/wiki/Special:FilePath/Portrait_of_William_Harvey_%281578_-_1657%29%2C_surgeon_Wellcome_M0006602.jpg"
     ]
   },
   {
@@ -146,17 +149,20 @@ window.MED360_HISTORY = [
     "year": 1846,
     "place": "Boston, Estados Unidos",
     "category": "Cirugía y hospitales",
-    "objectDate": "Inhalador histórico; demostración del 16 de octubre de 1846",
-    "license": "CC0 (reportada para el objeto)",
-    "credit": "Smithsonian, National Museum of American History",
-    "source": "https://americanhistory.si.edu/collections/object/nmah_1201037",
-    "commonsTitle": "",
-    "status": "manual",
-    "preview": "",
+    "objectDate": "Ilustración histórica de la demostración de 1846",
+    "license": "CC BY 4.0 (según registro previo)",
+    "credit": "Wellcome Collection, L0018427; H. B. Hall",
+    "source": "https://commons.wikimedia.org/wiki/File:Public_demonstration_of_etherization._Wellcome_L0018427.jpg",
+    "commonsTitle": "Public demonstration of etherization. Wellcome L0018427.jpg",
+    "status": "open",
+    "preview": "https://upload.wikimedia.org/wikipedia/commons/5/57/Public_demonstration_of_etherization._Wellcome_L0018427.jpg",
     "legend": [
-      "El inhalador histórico relacionado con la introducción del éter permite aproximarse a una de las transformaciones más profundas de la cirugía. La pieza es un objeto conservado en una colección museística; no debe confundirse con una fotografía tomada durante la demostración de anestesia de 1846.",
+      "Esta ilustración histórica representa la demostración pública de anestesia mediante éter realizada en el Massachusetts General Hospital el 16 de octubre de 1846. Se trata de una representación del acontecimiento, no de una fotografía de la intervención.",
       "El 16 de octubre de ese año, William Thomas Green Morton participó en una demostración pública exitosa de anestesia quirúrgica mediante éter en el Massachusetts General Hospital. Existieron experiencias anteriores con sustancias anestésicas, de modo que este episodio debe entenderse especialmente por su repercusión en la aceptación y difusión médica del procedimiento. La posibilidad de disminuir el dolor permitió modificar la duración y complejidad de las operaciones.",
       "La anestesiología contemporánea integra control de la conciencia, analgesia, ventilación y estabilidad hemodinámica. Sus técnicas requieren evaluación previa, monitorización y recuperación segura. El inhalador representa un antecedente tecnológico, no un dispositivo adecuado para la práctica actual. Su estudio muestra cómo un avance farmacológico requiere sistemas de administración, vigilancia clínica y profesionales capacitados para convertirse en una intervención segura."
+    ],
+    "fallbacks": [
+      "https://commons.wikimedia.org/wiki/Special:FilePath/Public_demonstration_of_etherization._Wellcome_L0018427.jpg"
     ]
   },
   {
@@ -211,12 +217,16 @@ window.MED360_HISTORY = [
     "credit": "Library of Congress, cph.3a53008",
     "source": "https://commons.wikimedia.org/wiki/File:Field_hospital_WWI.jpg",
     "commonsTitle": "Field hospital WWI.jpg",
-    "status": "hold",
-    "preview": "",
+    "status": "open",
+    "preview": "https://upload.wikimedia.org/wikipedia/commons/9/9d/Field_hospital_WWI.jpg",
     "legend": [
       "La fotografía histórica documenta un hospital de campaña estadounidense instalado en las ruinas de una iglesia en Francia. El entorno permite apreciar la adaptación de espacios no hospitalarios a necesidades de atención durante la Primera Guerra Mundial. La interpretación debe distinguir lo que está visible de las actividades que únicamente se conocen por el contexto histórico.",
       "Los servicios médicos militares tuvieron que responder a grandes demandas asistenciales, con dificultades de transporte, suministros e infraestructura. La atención escalonada, la clasificación clínica y la evacuación hacia establecimientos con mayor capacidad permitían organizar recursos limitados. Estas experiencias influyeron en el desarrollo posterior de la asistencia urgente y de los sistemas de traslado sanitario.",
       "En la medicina de emergencias contemporánea, la clasificación de pacientes prioriza la gravedad y la necesidad de intervención. La respuesta a desastres añade planificación, coordinación interinstitucional y continuidad del cuidado. Esta fotografía permite reflexionar sobre las condiciones materiales que afectan la asistencia médica y sobre la importancia de garantizar servicios organizados incluso cuando las instalaciones convencionales no están disponibles."
+    ],
+    "fallbacks": [
+      "https://commons.wikimedia.org/wiki/Special:FilePath/Field_hospital_WWI.jpg",
+      "https://tile.loc.gov/storage-services/service/pnp/cph/3a50000/3a53000/3a53000/3a53008v.jpg"
     ]
   },
   {
@@ -290,13 +300,18 @@ window.MED360_HISTORY = [
     "license": "CC BY 4.0 (reportada)",
     "credit": "Wellcome Collection, V0006860",
     "source": "https://wellcomecollection.org/works/uxfhstyu",
-    "commonsTitle": "",
-    "status": "manual",
-    "preview": "",
+    "commonsTitle": "Rabies vaccination in Pasteur's clinic in Paris. Lithograph Wellcome V0006860.jpg",
+    "status": "open",
+    "preview": "https://upload.wikimedia.org/wikipedia/commons/9/93/Rabies_vaccination_in_Pasteur%27s_clinic_in_Paris._Lithograph_Wellcome_V0006860.jpg",
     "legend": [
       "La litografía representa una actividad de vacunación antirrábica en un entorno clínico vinculado a las investigaciones de Louis Pasteur. Es una obra histórica que ilustra la introducción de un procedimiento preventivo después de una exposición infecciosa, no una reproducción exacta de la primera intervención.",
       "En 1885, Pasteur y sus colaboradores aplicaron un procedimiento experimental de inmunización a Joseph Meister después de una exposición a la rabia. La experiencia se convirtió en un episodio fundamental de la historia de la inmunología, aunque el proceso científico incluyó investigaciones previas, colaboración de otros profesionales y debates éticos. La rabia constituye un ejemplo particularmente importante porque la prevención antes del comienzo de los síntomas puede evitar una enfermedad de pronóstico extremadamente grave.",
       "En la actualidad, la profilaxis posexposición se basa en productos modernos, evaluación sanitaria y protocolos clínicos. Los preparados históricos no deben reproducirse. La ilustración permite vincular el desarrollo de la investigación microbiológica con los servicios de vacunación y con la importancia de acceder oportunamente a evaluación médica después de una exposición de riesgo."
+    ],
+    "fallbacks": [
+      "https://commons.wikimedia.org/wiki/Special:FilePath/Rabies_vaccination_in_Pasteur%27s_clinic_in_Paris._Lithograph_Wellcome_V0006860.jpg",
+      "https://upload.wikimedia.org/wikipedia/commons/4/47/Rabies_vaccination_in_Pasteur%27s_clinic_in_Paris._Lithograph._Wellcome_V0006860.jpg",
+      "https://commons.wikimedia.org/wiki/Special:FilePath/Rabies_vaccination_in_Pasteur%27s_clinic_in_Paris._Lithograph._Wellcome_V0006860.jpg"
     ]
   },
   {
@@ -311,12 +326,15 @@ window.MED360_HISTORY = [
     "credit": "Mikrobenjäger (edición de 1927); Wikimedia Commons",
     "source": "https://commons.wikimedia.org/wiki/File:Robert_Koch_in_seine_Laboratorium.jpg",
     "commonsTitle": "Robert Koch in seine Laboratorium.jpg",
-    "status": "hold",
-    "preview": "",
+    "status": "open",
+    "preview": "https://upload.wikimedia.org/wikipedia/commons/a/a2/Robert_Koch_in_seine_Laboratorium.jpg",
     "legend": [
       "La imagen de laboratorio asociada a Robert Koch permite estudiar el contexto en el que se consolidó la bacteriología médica. La reproducción seleccionada procede de una publicación posterior al descubrimiento del agente causal de la tuberculosis, por lo que deben distinguirse ambas fechas.",
       "En 1882, Koch presentó resultados que identificaban el bacilo responsable de la tuberculosis, conocido actualmente como Mycobacterium tuberculosis. Sus investigaciones contribuyeron a establecer procedimientos para observar, aislar y estudiar microorganismos en relación con enfermedades concretas. El desarrollo de métodos de tinción y cultivo permitió avanzar desde la descripción clínica hacia la identificación etiológica. Los principios clásicos de causalidad microbiana tienen limitaciones y se han ampliado con el conocimiento sobre portadores, virus y otros agentes.",
       "Actualmente, el diagnóstico de tuberculosis combina la valoración clínica con pruebas microbiológicas, métodos moleculares e imágenes cuando están indicadas. La prevención también requiere medidas de salud pública y acceso a tratamiento. Esta pieza destaca la importancia de la relación entre laboratorio, clínica y epidemiología para comprender las enfermedades infecciosas."
+    ],
+    "fallbacks": [
+      "https://commons.wikimedia.org/wiki/Special:FilePath/Robert_Koch_in_seine_Laboratorium.jpg"
     ]
   },
   {
@@ -411,8 +429,8 @@ window.MED360_HISTORY = [
     "credit": "CDC / Bruce G. Weniger; fotografía T. S. Satyan, OMS; PHIL 7613",
     "source": "https://wwwn.cdc.gov/phil/Details.aspx?pid=7613",
     "commonsTitle": "",
-    "status": "manual",
-    "preview": "",
+    "status": "open",
+    "preview": "historia-img/pieza21_viruela_cdc.png",
     "legend": [
       "La ficha histórica del CDC identifica una fotografía de actividades de vacunación durante las campañas de erradicación de la viruela en India en 1975. El documento representa el trabajo de los equipos sanitarios que hicieron posible un logro colectivo de alcance mundial.",
       "La erradicación no dependió exclusivamente de la disponibilidad de la vacuna. Los programas combinaron vigilancia epidemiológica, búsqueda activa de casos, notificación, investigación de contactos y estrategias de inmunización dirigidas a interrumpir la transmisión. La cooperación entre autoridades nacionales, organismos internacionales y trabajadores comunitarios permitió adaptar las intervenciones a contextos muy diferentes. En 1980, la Asamblea Mundial de la Salud declaró erradicada la viruela.",
@@ -471,12 +489,15 @@ window.MED360_HISTORY = [
     "credit": "Archivo reproducido en la biografía de Ève Curie; Commons",
     "source": "https://commons.wikimedia.org/wiki/File:Marie_Curie_-_Mobile_X-Ray-Unit.jpg",
     "commonsTitle": "Marie Curie - Mobile X-Ray-Unit.jpg",
-    "status": "hold",
-    "preview": "",
+    "status": "open",
+    "preview": "https://upload.wikimedia.org/wikipedia/commons/3/3d/Marie_Curie_-_Mobile_X-Ray-Unit.jpg",
     "legend": [
       "La fotografía histórica documenta una unidad de radiología móvil relacionada con las iniciativas de Marie Curie durante la Primera Guerra Mundial. Estos vehículos adaptados acercaban equipos diagnósticos a establecimientos donde las posibilidades de exploración radiológica eran limitadas.",
       "Curie impulsó la organización de servicios radiológicos y contribuyó a la capacitación del personal que los utilizaba. La posibilidad de localizar fracturas y cuerpos extraños mediante imágenes ayudaba a orientar decisiones quirúrgicas. Las unidades, conocidas popularmente como petites Curies, representan una aplicación de los conocimientos de física al cuidado médico en condiciones de infraestructura difícil. Su funcionamiento exigía integrar equipos eléctricos, transporte y personal preparado.",
       "La radiología portátil contemporánea permite realizar estudios en emergencias y unidades de cuidados intensivos, entre otros contextos. El empleo de radiación ionizante debe ajustarse a normas de seguridad y justificación clínica. La pieza también destaca la participación de las mujeres en la ciencia y recuerda que los avances tecnológicos necesitan sistemas que permitan ponerlos a disposición de quienes requieren atención."
+    ],
+    "fallbacks": [
+      "https://commons.wikimedia.org/wiki/Special:FilePath/Marie_Curie_-_Mobile_X-Ray-Unit.jpg"
     ]
   },
   {
@@ -510,13 +531,18 @@ window.MED360_HISTORY = [
     "license": "CC0 (reportada para la ficha)",
     "credit": "Ron Kroon / Anefo; Nationaal Archief",
     "source": "https://proxy.handle.net/10648/ab40021e-d0b4-102d-bcf8-003048976d84",
-    "commonsTitle": "",
-    "status": "manual",
-    "preview": "",
+    "commonsTitle": "Aankomst Dr. Chris Barnard op Schiphol. Hier tijdens persconferentie, Bestanddeelnr 921-3308.jpg",
+    "status": "open",
+    "preview": "https://upload.wikimedia.org/wikipedia/commons/b/b6/Aankomst_Dr._Chris_Barnard_op_Schiphol._Hier_tijdens_persconferentie%2C_Bestanddeelnr_921-3308.jpg",
     "legend": [
       "La fotografía de una conferencia de prensa de 1968 documenta la repercusión pública del primer trasplante cardíaco humano realizado en el Hospital Groote Schuur el 3 de diciembre de 1967. No es una fotografía de la operación, sino un documento posterior sobre el acontecimiento y su proyección internacional.",
       "El equipo dirigido por Christiaan Barnard realizó una intervención que demostró la posibilidad técnica de reemplazar un corazón insuficiente por un órgano procedente de un donante. El receptor sobrevivió durante 18 días. Su evolución puso de manifiesto las dificultades relacionadas con las infecciones, el rechazo inmunitario y el equilibrio necesario para mantener la función del injerto. El desarrollo posterior de técnicas quirúrgicas, conservación de órganos e inmunosupresión permitió mejorar los resultados.",
       "El trasplante cardíaco contemporáneo constituye una opción para determinados pacientes con insuficiencia cardíaca avanzada. Requiere selección clínica, valoración multidisciplinaria, seguimiento y tratamiento prolongado. El episodio histórico ofrece también una oportunidad para reflexionar sobre la donación, la ética y la distribución equitativa de órganos."
+    ],
+    "fallbacks": [
+      "https://commons.wikimedia.org/wiki/Special:FilePath/Aankomst_Dr._Chris_Barnard_op_Schiphol._Hier_tijdens_persconferentie%2C_Bestanddeelnr_921-3308.jpg",
+      "https://upload.wikimedia.org/wikipedia/commons/5/54/Christiaan_Barnard_1968.jpg",
+      "https://commons.wikimedia.org/wiki/Special:FilePath/Christiaan_Barnard_1968.jpg"
     ]
   },
   {
@@ -547,16 +573,19 @@ window.MED360_HISTORY = [
     "place": "Lima, Perú",
     "category": "Medicina peruana",
     "objectDate": "Retrato de aproximadamente 1880; investigación de 1885",
-    "license": "Dominio público reportado; alcance territorial pendiente",
+    "license": "Dominio público (Commons: autor fallecido en 1920)",
     "credit": "Eugenio Courret (atribución); Wikimedia Commons",
-    "source": "https://commons.wikimedia.org/wiki/File:Daniel_Alcides_Carri%C3%B3n_Garc%C3%ADa.jpg",
-    "commonsTitle": "Daniel Alcides Carrión García.jpg",
-    "status": "hold",
-    "preview": "",
+    "source": "https://commons.wikimedia.org/wiki/File:Daniel_Alcides_Carr%C3%ADon_Garc%C3%ADa.jpg",
+    "commonsTitle": "Daniel Alcides Carríon García.jpg",
+    "status": "open",
+    "preview": "https://upload.wikimedia.org/wikipedia/commons/9/99/Daniel_Alcides_Carr%C3%ADon_Garc%C3%ADa.jpg",
     "legend": [
       "El retrato histórico atribuido al estudio de Eugenio Courret forma parte de la memoria visual de Daniel Alcides Carrión García, estudiante de medicina vinculado a la investigación de la verruga peruana y la fiebre de la Oroya. La fotografía es anterior al episodio científico que motivó su reconocimiento histórico.",
       "En 1885, Carrión investigó la relación entre manifestaciones clínicas que en aquel momento no se comprendían plenamente. Su autoexperimentación produjo una enfermedad grave y falleció el 5 de octubre de ese año. Investigaciones posteriores permitieron identificar a Bartonella bacilliformis como agente etiológico y comprender mejor las distintas fases de la enfermedad. Su contribución debe situarse dentro de un proceso científico en el que participaron posteriormente muchos otros investigadores.",
       "En la actualidad, la investigación clínica debe respetar normas de evaluación ética, consentimiento y protección de los participantes. La experiencia de Carrión no constituye un modelo de procedimiento experimental reproducible. En el Perú, el Día de la Medicina Peruana se conmemora el 5 de octubre, fecha que permite reflexionar sobre la responsabilidad científica y social de la profesión."
+    ],
+    "fallbacks": [
+      "https://commons.wikimedia.org/wiki/Special:FilePath/Daniel_Alcides_Carr%C3%ADon_Garc%C3%ADa.jpg"
     ]
   },
   {
