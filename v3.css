@@ -13,3 +13,14 @@ body{background:var(--bg);color:var(--text);font-family:var(--font);font-size:15
 .welcome .heart-art{padding:56px 7% 30px;box-sizing:border-box;min-height:0}
 .welcome .heart-art>img{display:block;width:100%;height:auto;max-height:none;object-fit:contain;border-radius:18px;filter:drop-shadow(0 12px 22px #060e2440)}
 @media(max-width:680px){.welcome .heart-art{padding:42px 23px 24px;min-height:0}.welcome .heart-art>img{height:auto;border-radius:14px}}
+
+/* MED360: ilustración PNG transparente a tamaño amplio, sin marco. */
+@media (min-width: 1000px){
+  .dashboard .welcome{grid-template-columns:minmax(0,46%) minmax(0,54%)}
+}
+.welcome .heart-art{padding:12px 8px 12px 0;min-width:0;display:flex;align-items:center;justify-content:center;box-sizing:border-box}
+.welcome .heart-art>img{display:block;width:100%;height:auto;max-height:none;object-fit:contain;border-radius:0;background:none;filter:none}
+@media (max-width: 760px){
+  .welcome .heart-art{padding:12px 8px 20px;min-height:0}
+  .welcome .heart-art>img{width:100%;height:auto;max-height:none}
+}
