@@ -1,0 +1,1 @@
+window.MED360_HISTORY_LOCAL = {};
